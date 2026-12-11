@@ -1,0 +1,2222 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"Last-Translator: Antigravity <support@example.com>\n"
+"Language-Team: Vietnamese\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"1. 自动战斗依赖按键识别，请在游戏设置中打开快捷键显示，提升出牌准确率。\n"
+"2. 国际服玩家请将本模式配置中的\"游戏语言\"设置为繁体中文。"
+msgstr ""
+"1. Tự động chiến đấu phụ thuộc vào nhận diện phím tắt, vui lòng bật hiển thị phím tắt trong cài đặt game để tăng độ chính xác ra bài.\n"
+"2. Người chơi máy chủ Quốc tế (Global) vui lòng đặt \"Ngôn ngữ game\" trong cấu hình chế độ này thành Phồn thể (繁体中文)."
+
+msgid ""
+"1. 请主动打开游戏内自动战斗和自动剧情功能。\n"
+"2. 国际服玩家请将本模式配置中的\"游戏语言\"设置为繁体中文。"
+msgstr ""
+"1. Vui lòng chủ động bật tính năng tự động chiến đấu và tự động cốt truyện trong game.\n"
+"2. Người chơi máy chủ Quốc tế (Global) vui lòng đặt \"Ngôn ngữ game\" trong cấu hình chế độ này thành Phồn thể (繁体中文)."
+
+msgid ""
+"1.剧情内战斗关卡可手动开启出击模式调用自动战斗功能。\n"
+"2. 遇到卡厄思关卡请手动打开卡厄思模式。\n"
+"3. 剧情战斗关卡队伍需手动配置"
+msgstr ""
+"1. Trong các ải chiến đấu của cốt truyện, có thể mở thủ công chế độ Xuất kích để dùng tính năng tự động chiến đấu.\n"
+"2. Khi gặp ải Chaos, vui lòng mở thủ công chế độ Chaos.\n"
+"3. Đội hình ải chiến đấu cốt truyện cần thiết lập thủ công."
+
+msgid "Available Drop Down Value 1"
+msgstr "Giá trị Thả xuống Khả dụng 1"
+
+msgid "Available Drop Down Value 2"
+msgstr "Giá trị Thả xuống Khả dụng 2"
+
+msgid "Available Drop Down Value 3"
+msgstr "Giá trị Thả xuống Khả dụng 3"
+
+msgid "Boolean Config"
+msgstr "Cấu hình Boolean"
+
+msgid "Button Config"
+msgstr "Cấu hình Nút bấm"
+
+msgid "Button Options Config"
+msgstr "Cấu hình Tùy chọn Nút bấm"
+
+msgid "Button Value"
+msgstr "Nút bấm"
+
+msgid "Button configuration that displays all current values."
+msgstr "Cấu hình nút bấm hiển thị toàn bộ giá trị hiện tại."
+
+msgid "Button configuration with multiple action buttons."
+msgstr "Cấu hình nút bấm với nhiều nút thao tác."
+
+msgid "Button notification displayed."
+msgstr "Đã hiển thị thông báo nút bấm."
+
+msgid "Configuration Demo Task"
+msgstr "Nhiệm vụ Mẫu Cấu hình"
+
+msgid "Configuration values displayed."
+msgstr "Đã hiển thị các giá trị cấu hình."
+
+msgid ""
+"Demonstrates every configuration widget for English to Chinese translation."
+msgstr "Trình diễn các thành phần giao diện cấu hình và kiểm thử Việt hóa."
+
+msgid "Drop Down Config"
+msgstr "Cấu hình Hộp thả xuống"
+
+msgid "Drop Down Options Config"
+msgstr "Cấu hình Tùy chọn Hộp thả"
+
+msgid "Drop Down Value 1"
+msgstr "Giá trị Hộp thả 1"
+
+msgid "Drop Down Value 2"
+msgstr "Giá trị Hộp thả 2"
+
+msgid "Drop-down configuration with translated option values."
+msgstr "Cấu hình hộp thả xuống với các giá trị tùy chọn đã dịch."
+
+msgid "Dropdown option list restricted to available translated values."
+msgstr "Danh sách tùy chọn thả xuống giới hạn trong các giá trị đã dịch."
+
+msgid "Echo Key"
+msgstr "Phím Echo"
+
+msgid "F10"
+msgstr "F10"
+
+msgid "F11"
+msgstr "F11"
+
+msgid "F12"
+msgstr "F12"
+
+msgid "F9"
+msgstr "F9"
+
+msgid "False"
+msgstr "Tắt (False)"
+
+msgid "File Selector Config"
+msgstr "Cấu hình Chọn tệp"
+
+msgid "File selector configuration with an optional file filter."
+msgstr "Cấu hình chọn tệp với bộ lọc tệp tùy chọn."
+
+msgid "Float Config"
+msgstr "Cấu hình Số thực"
+
+msgid "Folder Selector Config"
+msgstr "Cấu hình Chọn thư mục"
+
+msgid "Folder selector configuration that stores the selected folder path."
+msgstr "Cấu hình chọn thư mục để lưu đường dẫn đã chọn."
+
+msgid "Game Hotkey Config"
+msgstr "Cấu hình Phím tắt Game"
+
+msgid "In Game Hotkey for Skills"
+msgstr "Phím tắt sử dụng kỹ năng trong game"
+
+msgid "Integer Config"
+msgstr "Cấu hình Số nguyên"
+
+msgid "Liberation Key"
+msgstr "Phím Giải phóng"
+
+msgid "List Config"
+msgstr "Cấu hình Danh sách"
+
+msgid "List Value 1"
+msgstr "Giá trị Danh sách 1"
+
+msgid "List Value 2"
+msgstr "Giá trị Danh sách 2"
+
+msgid "Multi Selection Config"
+msgstr "Cấu hình Chọn nhiều"
+
+msgid "Multi Selection Value 1"
+msgstr "Giá trị Chọn nhiều 1"
+
+msgid "Multi Selection Value 2"
+msgstr "Giá trị Chọn nhiều 2"
+
+msgid "Multi Selection Value 3"
+msgstr "Giá trị Chọn nhiều 3"
+
+msgid "Multi-line string configuration with a translated value."
+msgstr "Cấu hình văn bản nhiều dòng với giá trị đã dịch."
+
+msgid "OCR后端"
+msgstr "Backend OCR"
+
+msgid "OCR设置"
+msgstr "Cài đặt OCR"
+
+msgid "Open the shared global configuration example."
+msgstr "Mở ví dụ cấu hình toàn cục dùng chung."
+
+msgid "Resonance Key"
+msgstr "Phím Cộng hưởng"
+
+msgid "Select Demo File"
+msgstr "Chọn Tệp Mẫu"
+
+msgid "Select Demo Folder"
+msgstr "Chọn Thư mục Mẫu"
+
+msgid "Select one of the available drop-down values."
+msgstr "Vui lòng chọn một trong các giá trị thả xuống có sẵn."
+
+msgid "Select only available drop-down option values."
+msgstr "Chỉ chọn các giá trị tùy chọn thả xuống có sẵn."
+
+msgid "Select only available multi-selection values."
+msgstr "Chỉ chọn các giá trị chọn nhiều có sẵn."
+
+msgid "Show Config Values"
+msgstr "Hiển thị giá trị cấu hình"
+
+msgid "Show Notification"
+msgstr "Hiển thị thông báo"
+
+msgid "Single-line string configuration with a translated value."
+msgstr "Cấu hình chuỗi một dòng với giá trị đã dịch."
+
+msgid "String Config"
+msgstr "Cấu hình Chuỗi"
+
+msgid "String Value"
+msgstr "Giá trị Chuỗi"
+
+msgid "Sub Boolean Config"
+msgstr "Cấu hình Boolean phụ"
+
+msgid "Sub Float Config"
+msgstr "Cấu hình Số thực phụ"
+
+msgid "Sub String Config"
+msgstr "Cấu hình Chuỗi phụ"
+
+msgid "Sub String Value"
+msgstr "Giá trị Chuỗi phụ"
+
+msgid "Text Edit Config"
+msgstr "Cấu hình Đoạn văn bản"
+
+msgid "Text Edit Value"
+msgstr "Giá trị Đoạn văn"
+
+msgid "Tool Key"
+msgstr "Phím Công cụ"
+
+msgid "True"
+msgstr "Bật (True)"
+
+msgid "export_config"
+msgstr "Xuất cấu hình"
+
+msgid "hottest_config"
+msgstr "Cấu hình phổ biến"
+
+msgid "import_config"
+msgstr "Nhập cấu hình"
+
+msgid "一般根据frame来判断是否需要运行"
+msgstr "Thường dựa vào khung hình (frame) để xác định có cần chạy hay không"
+
+msgid "一键日常"
+msgstr "Nhiệm vụ Ngày Một Chạm"
+
+msgid "不暂停"
+msgstr "Không tạm dừng"
+
+msgid "丢弃卡牌优先级"
+msgstr "Ưu tiên vứt bỏ thẻ bài"
+
+msgid "主战员优先级"
+msgstr "Ưu tiên Đặc vụ dự bị / hỗ trợ"
+
+msgid "事件"
+msgstr "Sự kiện (Event)"
+
+msgid "从要推的图的最左边开始"
+msgstr "Bắt đầu từ ải ngoài cùng bên trái cần vượt"
+
+msgid "任务优先级"
+msgstr "Ưu tiên lựa chọn sự kiện / nhiệm vụ"
+
+msgid "休息"
+msgstr "Nghỉ ngơi (Rest)"
+
+msgid "优先使用金币治疗"
+msgstr "Ưu tiên dùng vàng để trị liệu"
+
+msgid "优先移除基础牌"
+msgstr "Ưu tiên xóa bài cơ bản"
+
+msgid "体力本"
+msgstr "Ải tiêu hao Thể lực"
+
+msgid "保存配置"
+msgstr "Lưu cấu hình"
+
+msgid "保留大于多少TB的存档"
+msgstr "Giữ lại bản lưu lớn hơn bao nhiêu TB"
+
+msgid "保留存档"
+msgstr "Giữ lại file lưu"
+
+msgid "公共区"
+msgstr "Khu vực Công cộng"
+
+msgid "兵棋推演"
+msgstr "Cờ chiến Quân sự"
+
+msgid "军备解析"
+msgstr "Phân tích Quân bị"
+
+msgid "冲锋"
+msgstr "Xung kích (SMG & MG)"
+
+msgid "决策构象"
+msgstr "Cấu hình Quyết sách"
+
+msgid "几轮后停止(0为不停止)"
+msgstr "Dừng sau bao nhiêu vòng (0 = Không dừng)"
+
+msgid "出战主战员优先级"
+msgstr "Ưu tiên Đặc vụ xuất chiến"
+
+msgid "出牌优先级"
+msgstr "Ưu tiên thứ tự ra bài"
+
+msgid "切换配置"
+msgstr "Đổi cấu hình"
+
+msgid "初始任务必须包含“移除2张”，否则重新开始；不能与“刷初始卡牌”同时使用。"
+msgstr ""
+"Nhiệm vụ khởi đầu bắt buộc phải có 'Xóa 2 thẻ', nếu không sẽ bắt đầu lại; "
+"không dùng đồng thời với 'Cày thẻ khởi đầu'."
+
+msgid "刷初始卡牌"
+msgstr "Cày thẻ bài khởi đầu"
+
+msgid "刷存档主战员"
+msgstr "Đặc vụ cày file lưu (Save)"
+
+msgid "刷梦边"
+msgstr "Cày Biên Giới Giấc Mơ"
+
+msgid "刷空档"
+msgstr "Cày khởi đầu có xóa 2 thẻ (Khoảng trống)"
+
+msgid "刷钱本"
+msgstr "Ải cày Tiền (Gold)"
+
+msgid "半自动剧情模式"
+msgstr "Chế độ Bán tự động Cốt truyện"
+
+msgid "卡牌名称和描述无需完整填写，输入几个关键字即可，但顺序须与游戏原文一致。"
+msgstr ""
+"Tên thẻ bài và mô tả không cần nhập đầy đủ, chỉ cần vài từ khóa nhưng thứ tự"
+" phải khớp với nguyên bản trong game."
+
+msgid "卡牌奖励优先级"
+msgstr "Ưu tiên loại phần thưởng thẻ bài"
+
+msgid "只打第一层"
+msgstr "Chỉ đánh tầng 1 (Farm nhanh)"
+
+msgid "国际服请设置为繁体中文"
+msgstr "Người chơi máy chủ Quốc tế (Global) vui lòng chọn Phồn thể (繁体中文)."
+
+msgid "填写目标卡牌名称后反复刷新初始卡牌；不能与“刷空档”同时使用。"
+msgstr ""
+"Nhập tên thẻ mục tiêu để liên tục làm mới thẻ khởi đầu; không dùng đồng thời"
+" với 'Cày khoảng trống'."
+
+msgid "复制卡牌列表"
+msgstr "Danh sách bài cần sao chép"
+
+msgid "多少信用点以上冥想"
+msgstr "Mức Credit tối thiểu để thiền định"
+
+msgid "大月卡"
+msgstr "Thẻ Tháng Cao Cấp"
+
+msgid "存储数据保存上限大于多少"
+msgstr "Giới hạn dung lượng lưu trữ trên bao nhiêu (TB)"
+
+msgid "导入配置码"
+msgstr "Nhập mã cấu hình"
+
+msgid "导出配置码"
+msgstr "Xuất mã cấu hình"
+
+msgid "小怪"
+msgstr "Quái thường (Normal)"
+
+msgid "尘烟"
+msgstr "Bụi khói"
+
+msgid ""
+"开启后每5分钟自动上传匿名的配置信息和胜率，帮助统计热门配置。\n"
+"不上传任何个人信息、游戏账号、截图、IP地址等隐私数据。\n"
+"仅上传配置内容和胜率统计数据。"
+msgstr ""
+"Khi bật, mỗi 5 phút sẽ tự động tải lên ẩn danh thông tin cấu hình và tỷ lệ thắng để đóng góp vào danh sách cấu hình phổ biến.\n"
+"Tuyệt đối không tải lên thông tin cá nhân, tài khoản game, ảnh chụp màn hình hay địa chỉ IP.\n"
+"Chỉ tải lên nội dung cấu hình và số liệu thống kê."
+
+msgid "手枪"
+msgstr "Súng ngắn (HG)"
+
+msgid "拉黑主战员"
+msgstr "Đặc vụ đưa vào danh sách đen"
+
+msgid "拉黑任务"
+msgstr "Sự kiện / nhiệm vụ đưa vào danh sách đen"
+
+msgid "指定面具卡牌"
+msgstr "Chỉ định thẻ Mặt nạ"
+
+msgid "推图"
+msgstr "Vượt ải cốt truyện"
+
+msgid "收菜"
+msgstr "Thu hoạch tài nguyên"
+
+msgid "日文"
+msgstr "Tiếng Nhật"
+
+msgid "是否上传配置"
+msgstr "Tự động tải lên cấu hình ẩn danh"
+
+msgid "梦边"
+msgstr "Tự động tìm kiếm thẻ Truyền thuyết Biên giới Giấc mơ (梦之边境)"
+
+msgid "治疗崩溃"
+msgstr "Tự động trị liệu sụp đổ tinh thần"
+
+msgid "活动情报补给"
+msgstr "Tiếp tế Tình báo Sự kiện"
+
+msgid "活动自律"
+msgstr "Ủy thác Sự kiện"
+
+msgid "测试trigger"
+msgstr "Tự động xử lý Kẻ địch bí mật"
+
+msgid "深度搜索"
+msgstr "Tìm kiếm Chuyên sâu"
+
+msgid "游戏语言"
+msgstr "Ngôn ngữ game"
+
+msgid "热门配置"
+msgstr "Cấu hình phổ biến"
+
+msgid "狙击"
+msgstr "Bắn tỉa (RF & BLD)"
+
+msgid "班组"
+msgstr "Tiểu đội"
+
+msgid "生命值大于多少优先闪光(百分比)"
+msgstr "HP trên bao nhiêu % ưu tiên làm sáng"
+
+msgid "移除卡牌列表"
+msgstr "Danh sách bài cần xóa"
+
+msgid "突击"
+msgstr "Đột kích (AR & SG)"
+
+msgid "竞技场"
+msgstr "Đấu trường (Arena)"
+
+msgid "第几层boss前自动暂停"
+msgstr "Tự động tạm dừng trước Boss tầng thứ mấy"
+
+msgid "简体中文"
+msgstr "Tiếng Trung Giản thể (Bản CN)"
+
+msgid "精英"
+msgstr "Tinh anh (Elite)"
+
+msgid "繁体中文"
+msgstr "Tiếng Trung Phồn thể (Bản Global / Quốc tế)"
+
+msgid "自动"
+msgstr "Tự động (Auto)"
+
+msgid "自动出击模式"
+msgstr "Chế độ Tự động Xuất kích"
+
+msgid "自动刷体力"
+msgstr "Tự động cày Thể lực"
+
+msgid "自动卡厄思模式"
+msgstr "Chế độ Tự động Kaos"
+
+msgid "自动模式仅在内存不少于12GB的Intel设备上使用OpenVINO，其他设备使用ONNX Runtime。修改后重启程序生效。"
+msgstr ""
+"Chế độ Tự động chỉ bật OpenVINO trên thiết bị Intel có RAM từ 12GB trở lên, "
+"các thiết bị khác sẽ dùng ONNX Runtime. Thay đổi sẽ có hiệu lực sau khi khởi"
+" động lại."
+
+msgid "英文"
+msgstr "Tiếng Anh"
+
+msgid "获得卡牌优先级"
+msgstr "Ưu tiên chọn nhận bài"
+
+msgid "装备1号位优先级"
+msgstr "Ưu tiên Trang bị ô 1"
+
+msgid "装备2号位优先级"
+msgstr "Ưu tiên Trang bị ô 2"
+
+msgid "装备3号位优先级"
+msgstr "Ưu tiên Trang bị ô 3"
+
+msgid "触发器会不断调用run方法"
+msgstr "Trình kích hoạt liên tục gọi hàm run"
+
+msgid "购买免费礼包"
+msgstr "Nhận gói quà miễn phí"
+
+msgid "路线优先级"
+msgstr "Ưu tiên lựa chọn lộ trình"
+
+msgid "跳过非优先级卡牌"
+msgstr "Bỏ qua thẻ bài không ưu tiên"
+
+msgid "进入商店"
+msgstr "Tự động vào Cửa hàng (Shop)"
+
+msgid "选择游戏客户端语言，影响OCR文本匹配"
+msgstr "Chọn ngôn ngữ client game, ảnh hưởng đến độ chuẩn xác nhận diện OCR"
+
+msgid "邮件"
+msgstr "Hộp thư"
+
+msgid "配置上传"
+msgstr "Tải lên Cấu hình"
+
+msgid "配置操作"
+msgstr "Thao tác cấu hình"
+
+msgid "闪光优先级"
+msgstr "Thứ tự ưu tiên làm sáng chi tiết"
+
+msgid "闪光卡牌列表"
+msgstr "Danh sách bài cần làm sáng (Flash)"
+
+msgid "需要冥想的卡牌"
+msgstr "Thẻ bài cần thiền định (Delang)"
+
+msgid "面具卡牌刻印"
+msgstr "Khắc ấn trên thẻ Mặt nạ"
+
+msgid "领任务"
+msgstr "Nhận nhiệm vụ"
+
+msgid "领取奖励"
+msgstr "Tự động nhận thưởng"
+
+msgid "领取奖励(只使用验证卡)"
+msgstr "Nhận thưởng (Chỉ dùng thẻ xác thực)"
+
+msgid "首层刷特定闪光"
+msgstr "Tầng 1 cày làm sáng đặc định"
+
+msgid "默认刷闪光优先级第一张，可刷神闪，第一层没刷出自动逃脱"
+msgstr ""
+"Mặc định cày thẻ đầu tiên trong ưu tiên làm sáng, có thể cày Thần Sáng. Nếu "
+"tầng 1 không ra sẽ tự động đào tẩu."
+
+msgid "从右往左出牌"
+msgstr "Ra bài từ phải sang trái"
+
+msgid "DiagnosisTask"
+msgstr "Chẩn đoán Môi trường & Hệ thống"
+
+msgid "Diagnosis"
+msgstr "Chẩn đoán"
+
+msgid "QQ群"
+msgstr "Nhóm QQ"
+
+msgid "QQ频道"
+msgstr "Kênh QQ"
+
+msgid "Modify"
+msgstr "Chỉnh sửa"
+
+msgid "Move Up"
+msgstr "Di chuyển lên"
+
+msgid "Move Down"
+msgstr "Di chuyển xuống"
+
+msgid "Available Options"
+msgstr "Tùy chọn khả dụng"
+
+msgid "Selected Options"
+msgstr "Tùy chọn đã chọn"
+
+msgid "Click an option to add it."
+msgstr "Nhấp vào một tùy chọn để thêm vào danh sách."
+
+msgid "Search options..."
+msgstr "Tìm kiếm tùy chọn..."
+
+msgid "Operation"
+msgstr "Thao tác"
+
+msgid "Reset Config"
+msgstr "Đặt lại cấu hình mặc định"
+
+msgid "Add Start Menu Shortcut"
+msgstr "Thêm lối tắt vào Start Menu"
+
+msgid "Delete Task"
+msgstr "Xóa nhiệm vụ"
+
+msgid "海德玛丽"
+msgstr "Hydemary (海德玛丽)"
+
+msgid "九"
+msgstr "Cửu - Nine (九)"
+
+msgid "力"
+msgstr "Lực - Riki (力)"
+
+msgid "绯"
+msgstr "Phi - Scarlet (绯)"
+
+msgid "米卡"
+msgstr "Mika (米卡)"
+
+msgid "尼娅"
+msgstr "Nia (尼娅)"
+
+msgid "蒂菲拉"
+msgstr "Tiphila (蒂菲拉)"
+
+msgid "麦格纳"
+msgstr "Magna (麦格纳)"
+
+msgid "卡修斯"
+msgstr "Cassius (卡修斯)"
+
+msgid "黛安娜"
+msgstr "Diana (黛安娜)"
+
+msgid "阿黛尔海特"
+msgstr "Adelheid (阿黛尔海特)"
+
+msgid "展开极光"
+msgstr "Mở cực quang (展开极光)"
+
+msgid "解放极光"
+msgstr "Giải phóng cực quang (解放极光)"
+
+msgid "极光剑"
+msgstr "Cực quang kiếm (极光剑)"
+
+msgid "凝聚极光"
+msgstr "Ngưng tụ cực quang (凝聚极光)"
+
+msgid "剑雨"
+msgstr "Mưa kiếm - Kiếm vũ (剑雨)"
+
+msgid "一缕光芒"
+msgstr "Luồng sáng - 1 (一缕光芒)"
+
+msgid "缕光芒"
+msgstr "Luồng sáng (缕光芒)"
+
+msgid "万众英雄"
+msgstr "Vạn chúng anh hùng (万众英雄)"
+
+msgid "水之源"
+msgstr "Nguồn nước (水之源)"
+
+msgid "水之伞"
+msgstr "Dù nước (水之伞)"
+
+msgid "海潮的庇护"
+msgstr "Biển triều che chở (海潮的庇护)"
+
+msgid "剑幕"
+msgstr "Kiếm màn (剑幕)"
+
+msgid "剑光"
+msgstr "Kiếm quang (剑光)"
+
+msgid "作战分析"
+msgstr "Phân tích tác chiến (作战分析)"
+
+msgid "梦之边境"
+msgstr "Biên giới giấc mơ (梦之边境)"
+
+msgid "装备包"
+msgstr "Túi trang bị (装备包)"
+
+msgid "剑雨感应：生成2张极光剑"
+msgstr "Cảm ứng Mưa kiếm: Tạo 2 Cực quang kiếm (剑雨感应)"
+
+msgid "剑雨赋予其回收"
+msgstr "Mưa kiếm gán Thu hồi (剑雨赋予其回收)"
+
+msgid "缕光芒80%"
+msgstr "Luồng sáng 80% (缕光芒80%)"
+
+msgid "缕光芒216%"
+msgstr "Luồng sáng 216% (缕光芒216%)"
+
+msgid "展开极光70%"
+msgstr "Mở cực quang 70% (展开极光70%)"
+
+msgid "展开极光安息唯一"
+msgstr "Mở cực quang An nghỉ Duy nhất (展开极光安息唯一)"
+
+msgid "展开极光200%"
+msgstr "Mở cực quang 200% (展开极光200%)"
+
+msgid "选取随机3条命运"
+msgstr "Chọn ngẫu nhiên 3 vận mệnh"
+
+msgid "信用点增加"
+msgstr "Tăng Credit (Điểm tín dụng)"
+
+msgid "移除"
+msgstr "Xóa bài (Remove)"
+
+msgid "复制"
+msgstr "Sao chép bài (Copy)"
+
+msgid "咒术卡牌"
+msgstr "Thẻ Chú thuật (Curse)"
+
+msgid "压力"
+msgstr "Áp lực (Stress)"
+
+msgid "丢弃最多2张卡牌"
+msgstr "Vứt bỏ tối đa 2 thẻ bài"
+
+msgid "自身攻击卡牌伤害总量提升30%"
+msgstr "Tăng 30% tổng sát thương bài tấn công của bản thân"
+
+msgid "蚀化臂铠"
+msgstr "Giáp tay ăn mòn (蚀化臂铠)"
+
+msgid "拷问工具箱"
+msgstr "Hộp công cụ tra tấn (拷问工具箱)"
+
+msgid "异象石碑"
+msgstr "Bia đá dị tượng (异象石碑)"
+
+msgid "1"
+msgstr "Tầng 1"
+
+msgid "2"
+msgstr "Tầng 2"
+
+msgid "3"
+msgstr "Tầng 3"
+
+msgid ""
+"PC version requires admin privileges, Please restart this app with admin "
+"privileges!"
+msgstr ""
+"Phiên bản PC yêu cầu quyền Quản trị viên (Administrator). Vui lòng khởi động"
+" lại công cụ với quyền Run as Administrator!"
+
+msgid ""
+"Resolution {resolution} check failed, some tasks might not work correctly!"
+msgstr ""
+"Kiểm tra độ phân giải {resolution} thất bại, một số tính năng có thể hoạt "
+"động không chính xác!"
+
+msgid ""
+"This is a free software. If you purchased this anywhere, request a refund "
+"from the seller."
+msgstr ""
+"Đây là phần mềm hoàn toàn miễn phí mã nguồn mở. Nếu bạn đã mua nó ở bất kỳ "
+"đâu, hãy yêu cầu người bán hoàn tiền ngay lập tức!"
+
+msgid "Are you sure you want to delete {}"
+msgstr "Bạn có chắc chắn muốn xóa nhiệm vụ \"{}\" không?"
+
+msgid "Failed to modify task: cannot delete old task"
+msgstr "Chỉnh sửa nhiệm vụ thất bại: không thể xóa nhiệm vụ cũ"
+
+msgid "Failed to open modify dialog"
+msgstr "Không thể mở hộp thoại chỉnh sửa"
+
+msgid "Failed to save"
+msgstr "Lưu thất bại"
+
+msgid "File Changed Externally"
+msgstr "Tệp đã bị thay đổi từ bên ngoài"
+
+msgid "Invalid Class Name. Must be English characters only."
+msgstr "Tên lớp không hợp lệ. Chỉ được sử dụng ký tự tiếng Anh không dấu."
+
+msgid ""
+"Invalid file name. Use English letters, numbers, underscores, hyphens only."
+msgstr ""
+"Tên tệp không hợp lệ. Chỉ được sử dụng chữ cái tiếng Anh, số, dấu gạch dưới "
+"hoặc gạch nối."
+
+msgid "Invalid relative path. Example: ok_tasks/LabelEnum.py"
+msgstr "Đường dẫn tương đối không hợp lệ. Ví dụ: ok_tasks/LabelEnum.py"
+
+msgid ""
+"Make sure that you trust the script publisher, unverified script can and not"
+" limited to steal your account/ data money, destroy your data, harm/ "
+"controlling your computer."
+msgstr ""
+"Hãy chắc chắn rằng bạn tin tưởng người phát hành tập lệnh. Các tập lệnh chưa"
+" được xác minh có thể đánh cắp tài khoản, phá hủy dữ liệu hoặc gây hại cho "
+"máy tính của bạn."
+
+msgid "Select tasks to export:"
+msgstr "Chọn các nhiệm vụ cần xuất:"
+
+msgid "Select task to copy..."
+msgstr "Chọn nhiệm vụ cần sao chép..."
+
+msgid "Task not found in cache"
+msgstr "Không tìm thấy nhiệm vụ trong bộ nhớ đệm"
+
+msgid "Task rebuilt successfully."
+msgstr "Đã tạo lại nhiệm vụ thành công."
+
+msgid "The current task has unsaved changes. Do you want to save them?"
+msgstr ""
+"Nhiệm vụ hiện tại có thay đổi chưa được lưu. Bạn có muốn lưu lại không?"
+
+msgid ""
+"The file was modified externally. Do you want to overwrite your unsaved "
+"changes?"
+msgstr ""
+"Tệp đã bị thay đổi từ bên ngoài. Bạn có muốn ghi đè lên các thay đổi chưa "
+"lưu không?"
+
+msgid "Warning"
+msgstr "Cảnh báo"
+
+msgid "No capture method available. Please start capture first."
+msgstr ""
+"Chưa có phương thức chụp màn hình nào khả dụng. Vui lòng bấm Bắt đầu kết nối"
+" trước."
+
+msgid "ok_tasks/assets (custom scripts)"
+msgstr "ok_tasks/assets (Tập lệnh tùy chỉnh)"
+
+msgid "assets (standalone app)"
+msgstr "assets (Ứng dụng độc lập)"
+
+msgid "Script Name:"
+msgstr "Tên tập lệnh:"
+
+msgid "Script name is required."
+msgstr "Vui lòng nhập tên tập lệnh."
+
+msgid "Select Script File"
+msgstr "Chọn tệp tập lệnh"
+
+msgid "Task file already exists."
+msgstr "Tệp nhiệm vụ đã tồn tại."
+
+msgid "No tasks to export."
+msgstr "Không có nhiệm vụ nào để xuất."
+
+msgid "OKScript Files (*.okscript);;All Files (*)"
+msgstr "Tệp OKScript (*.okscript);;Tất cả tệp (*)"
+
+msgid "Please select at least one task to export."
+msgstr "Vui lòng chọn ít nhất một nhiệm vụ để xuất."
+
+msgid "Record will override the current script logic. Continue?"
+msgstr "Ghi lại sẽ ghi đè lên logic tập lệnh hiện tại. Tiếp tục?"
+
+msgid "Recording will start when window "
+msgstr "Quá trình ghi sẽ bắt đầu khi cửa sổ "
+
+msgid "Relative path, e.g. ok_tasks/LabelEnum.py"
+msgstr "Đường dẫn tương đối, ví dụ: ok_tasks/LabelEnum.py"
+
+msgid "Right click to copy color"
+msgstr "Nhấp chuột phải để sao chép mã màu"
+
+msgid "Save completed successfully to: {}"
+msgstr "Đã lưu thành công vào: {}"
+
+msgid "Save failed: {e}"
+msgstr "Lưu thất bại: {e}"
+
+msgid "Screenshot failed: {e}"
+msgstr "Chụp ảnh màn hình thất bại: {e}"
+
+msgid "Screenshot saved: {}"
+msgstr "Đã lưu ảnh chụp màn hình: {}"
+
+msgid "Failed to capture frame."
+msgstr "Không thể lấy khung hình ảnh chụp."
+
+msgid "Delete (D)"
+msgstr "Xóa (Phím D)"
+
+msgid "Delete failed: {e}"
+msgstr "Xóa thất bại: {e}"
+
+msgid "Draw (R)"
+msgstr "Vẽ khung (Phím R)"
+
+msgid "Modify (Double Click)"
+msgstr "Chỉnh sửa (Nhấp đúp)"
+
+msgid "Markup Editor"
+msgstr "Trình chỉnh sửa Đánh dấu"
+
+msgid "Name required"
+msgstr "Yêu cầu nhập tên"
+
+msgid "No annotations to save."
+msgstr "Không có ghi chú nào để lưu."
+
+msgid "Bounding Box"
+msgstr "Khung nhận diện"
+
+msgid "Category name"
+msgstr "Tên danh mục"
+
+msgid "Category:"
+msgstr "Danh mục:"
+
+msgid "Width:"
+msgstr "Chiều rộng:"
+
+msgid "Height:"
+msgstr "Chiều cao:"
+
+msgid "Version:"
+msgstr "Phiên bản:"
+
+msgid "Other"
+msgstr "Khác"
+
+msgid "I understand the risks and want to import this script."
+msgstr "Tôi hiểu rõ rủi ro và vẫn muốn nhập tập lệnh này."
+
+msgid "Image deleted."
+msgstr "Đã xóa hình ảnh."
+
+msgid "Import failed"
+msgstr "Nhập thất bại"
+
+msgid "Already exists in "
+msgstr "Đã tồn tại trong "
+
+msgid "Are you sure you want to delete the script "
+msgstr "Bạn có chắc chắn muốn xóa tập lệnh "
+
+msgid "Waiting for {task_name} task to be completed"
+msgstr "Đang chờ nhiệm vụ \"{task_name}\" hoàn thành"
+
+msgid "Actions"
+msgstr "Hành động"
+
+msgid "Alert"
+msgstr "Thông báo / Cảnh báo"
+
+msgid "Browse"
+msgstr "Duyệt tìm..."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Clear"
+msgstr "Xóa trắng"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Completed"
+msgstr "Đã hoàn thành"
+
+msgid "Confirm"
+msgstr "Xác nhận"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Disabled"
+msgstr "Tắt"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Enabled"
+msgstr "Bật"
+
+msgid "Error"
+msgstr "Lỗi"
+
+msgid "Info"
+msgstr "Thông tin"
+
+msgid "No"
+msgstr "Tắt"
+
+msgid "OK"
+msgstr "Đồng ý"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Resume"
+msgstr "Tiếp tục"
+
+msgid "Running"
+msgstr "Đang chạy"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Stopped"
+msgstr "Đã dừng"
+
+msgid "Success"
+msgstr "Thành công"
+
+msgid "Version Update"
+msgstr "Cập nhật Phiên bản"
+
+msgid "Yes"
+msgstr "Bật"
+
+msgid "{key} is invalid, please check the hotkey config!"
+msgstr "Phím {key} không hợp lệ, vui lòng kiểm tra cấu hình phím tắt!"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "Capture"
+msgstr "Chụp màn hình"
+
+msgid "Capture Error"
+msgstr "Lỗi chụp màn hình"
+
+msgid "Debug"
+msgstr "Bản thử nghiệm"
+
+msgid "Do you want to exit the application?"
+msgstr "Bạn có chắc chắn muốn thoát ứng dụng không?"
+
+msgid "Do you want to restart the application?"
+msgstr "Bạn có muốn khởi động lại ứng dụng không?"
+
+msgid "Exit"
+msgstr "Thoát"
+
+msgid "Guide"
+msgstr "Hướng dẫn"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "Hướng dẫn"
+msgstr "Hướng dẫn sử dụng"
+
+msgid "Minimize to Tray"
+msgstr "Thu nhỏ xuống khay hệ thống"
+
+msgid "One Time Tasks"
+msgstr "Nhiệm vụ Một lần"
+
+msgid "Pause Success."
+msgstr "Tạm dừng thành công."
+
+msgid "Please check whether the game window is selected correctly!"
+msgstr "Vui lòng kiểm tra xem đã chọn đúng cửa sổ game hay chưa!"
+
+msgid "Restart"
+msgstr "Khởi động lại"
+
+msgid "Run Code"
+msgstr "Chạy mã"
+
+msgid "Schedule"
+msgstr "Lập lịch"
+
+msgid "Script"
+msgstr "Tập lệnh (Script)"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Show Window"
+msgstr "Hiện cửa sổ"
+
+msgid "Start Success."
+msgstr "Bắt đầu thành công."
+
+msgid "Tasks"
+msgstr "Nhiệm vụ"
+
+msgid "Templates"
+msgstr "Mẫu hình ảnh"
+
+msgid "Trigger Tasks"
+msgstr "Nhiệm vụ tự động kích hoạt"
+
+msgid "Triggers"
+msgstr "Tự động (Triggers)"
+
+msgid ", the supported min resolution is {min_size}"
+msgstr ", độ phân giải tối thiểu được hỗ trợ là {min_size}"
+
+msgid ", the supported ratio is {supported_ratio}"
+msgstr ", tỉ lệ khung hình hỗ trợ là {supported_ratio}"
+
+msgid "Can't start game, make sure the game is installed"
+msgstr "Không thể khởi động game, hãy đảm bảo game đã được cài đặt trên máy"
+
+msgid "Capture failed, please check game window"
+msgstr "Chụp màn hình thất bại, vui lòng kiểm tra lại cửa sổ game"
+
+msgid "Emulator is not connected, start the emulator first!"
+msgstr "Chưa kết nối phần mềm giả lập, vui lòng khởi động giả lập trước!"
+
+msgid "GPU Driver Warning"
+msgstr "Cảnh báo Trình điều khiển (Driver) Card đồ họa"
+
+msgid "Game path does not exist, Please open game manually!"
+msgstr "Đường dẫn game không tồn tại, vui lòng mở game thủ công!"
+
+msgid "No game selected!"
+msgstr "Chưa chọn cửa sổ game!"
+
+msgid "Selected capture method is not supported by the game or your system!"
+msgstr ""
+"Phương thức chụp màn hình đã chọn không được game hoặc hệ điều hành hỗ trợ!"
+
+msgid "Start game failed, please start game first"
+msgstr "Khởi động game thất bại, vui lòng tự mở game trước"
+
+msgid "Start game timeout!"
+msgstr "Quá thời gian chờ khởi động game!"
+
+msgid "{vendor} {feature} is enabled and may cause malfunctions!"
+msgstr ""
+"{vendor} {feature} đang được bật và có thể gây lỗi nhận diện hình ảnh!"
+
+msgid "{} is not connected, please select the game window."
+msgstr "{} chưa được kết nối, vui lòng chọn cửa sổ game."
+
+msgid "Android"
+msgstr "Bản Android"
+
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgid "Capture Method"
+msgstr "Phương thức chụp màn hình"
+
+msgid "Choose Interaction"
+msgstr "Chọn phương thức thao tác"
+
+msgid "Choose Window"
+msgstr "Chọn cửa sổ"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Debug Overlay"
+msgstr "Cửa sổ nổi gỡ lỗi"
+
+msgid "Disable Boxes"
+msgstr "Tắt khung đánh dấu"
+
+msgid "Disconnected"
+msgstr "Đã ngắt kết nối"
+
+msgid "Emulator"
+msgstr "Giả lập (Emulator)"
+
+msgid "Enable Boxes"
+msgstr "Bật khung đánh dấu"
+
+msgid "Export Logs"
+msgstr "Xuất nhật ký"
+
+msgid "Export failed"
+msgstr "Xuất nhật ký thất bại"
+
+msgid "Hide Log on Overlay"
+msgstr "Ẩn nhật ký trên màn hình nổi"
+
+msgid "Install Folder"
+msgstr "Thư mục cài đặt"
+
+msgid "Log Folder"
+msgstr "Thư mục nhật ký"
+
+msgid "Open Logs"
+msgstr "Mở thư mục nhật ký"
+
+msgid "PC"
+msgstr "Bản PC"
+
+msgid "Please Start First"
+msgstr "Vui lòng bấm Bắt đầu trước"
+
+msgid "Refreshing"
+msgstr "Đang làm mới"
+
+msgid "Screenshot Folder"
+msgstr "Thư mục ảnh chụp"
+
+msgid "Search title or exe..."
+msgstr "Tìm kiếm tiêu đề hoặc tệp exe..."
+
+msgid "Show Log on Overlay"
+msgstr "Hiện nhật ký trên màn hình nổi"
+
+msgid "View Log"
+msgstr "Xem nhật ký"
+
+msgid "Game Window Disconnected"
+msgstr "Mất kết nối với cửa sổ game"
+
+msgid "Paused: PC Game Window Must Be in Front!"
+msgstr "Đã tạm dừng: Cửa sổ game bản PC phải ở phía trước (tiền cảnh)!"
+
+msgid "Start Game"
+msgstr "Khởi động Game"
+
+msgid "Waiting for task to be enabled"
+msgstr "Nhấp để chọn nhiệm vụ bắt đầu"
+
+msgid "Pause All"
+msgstr "Tạm dừng tất cả"
+
+msgid "Start All"
+msgstr "Bắt đầu tất cả"
+
+msgid "ADB(Supports Background, Slow, High Compatibility, High Latency)"
+msgstr "ADB (Hỗ trợ chạy nền, độ tương thích cao, độ trễ cao)"
+
+msgid "Browser Capture"
+msgstr "Chụp cửa sổ trình duyệt"
+
+msgid "Game Window"
+msgstr "Cửa sổ Game"
+
+msgid "Ipc (MuMuPlayer12 version >= 4.0)"
+msgstr "Ipc (MuMuPlayer12 phiên bản >= 4.0)"
+
+msgid "ADBInteraction"
+msgstr "Thao tác ADB"
+
+msgid "BrowserInteraction"
+msgstr "Thao tác trình duyệt"
+
+msgid "Default Interaction"
+msgstr "Thao tác mặc định"
+
+msgid "WindowsInteraction"
+msgstr "Thao tác Windows"
+
+msgid "Loading"
+msgstr "Đang tải"
+
+msgid "Starting, timeout after {seconds_left} seconds."
+msgstr "Đang khởi động, sẽ hết thời gian sau {seconds_left} giây."
+
+msgid "Instructions"
+msgstr "Hướng dẫn sử dụng"
+
+msgid "Disable"
+msgstr "Tắt"
+
+msgid "Enable"
+msgstr "Bật"
+
+msgid "Create Task"
+msgstr "Tạo nhiệm vụ"
+
+msgid "Time Elapsed"
+msgstr "Thời gian đã chạy"
+
+msgid "Value"
+msgstr "Giá trị"
+
+msgid "Are you sure you want to delete the script \"{}\"?"
+msgstr "Bạn có chắc chắn muốn xóa script \"{}\" không?"
+
+msgid "Confirm Delete"
+msgstr "Xác nhận xóa"
+
+msgid "Delete Script"
+msgstr "Xóa script"
+
+msgid "App Config"
+msgstr "Cấu hình Ứng dụng"
+
+msgid "Application Theme"
+msgstr "Chủ đề Giao diện"
+
+msgid "Change the appearance of the application"
+msgstr "Thay đổi giao diện màu sắc của ứng dụng"
+
+msgid "Configuration takes effect after restart"
+msgstr "Cấu hình sẽ có hiệu lực sau khi khởi động lại ứng dụng"
+
+msgid "Dark"
+msgstr "Tối"
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Set your preferred language"
+msgstr "Chọn ngôn ngữ hiển thị mong muốn của bạn"
+
+msgid "Updated successfully"
+msgstr "Cập nhật thành công"
+
+msgid "Use system setting"
+msgstr "Theo hệ thống"
+
+msgid "Arknights: Endfield"
+msgstr "Arknights: Endfield (明日方舟：终末地)"
+
+msgid "Beta Version"
+msgstr "Bản Thử nghiệm (Beta)"
+
+msgid "Chaos Zero Nightmare"
+msgstr "Chaos Zero Nightmare (卡厄思梦境)"
+
+msgid "Check for updates"
+msgstr "Kiểm tra bản cập nhật mới"
+
+msgid "Downgrade success {from_version} -> {to_version}"
+msgstr "Hạ cấp thành công {from_version} -> {to_version}"
+
+msgid "Download Debug"
+msgstr "Tải bản Thử nghiệm (Debug)"
+
+msgid "Download Error:"
+msgstr "Lỗi tải xuống: "
+
+msgid "Download Release"
+msgstr "Tải bản Chính thức (Release)"
+
+msgid "Duet Night Abyss"
+msgstr "Duet Night Abyss (二重螺旋)"
+
+msgid "Girls' Frontline 2"
+msgstr "Girls' Frontline 2 (少前2)"
+
+msgid "Neverness to Everness"
+msgstr "Neverness to Everness (异环)"
+
+msgid "Onmyoji"
+msgstr "Onmyoji (阴阳师)"
+
+msgid "Other Projects"
+msgstr "Dự án liên quan"
+
+msgid "Stable Version"
+msgstr "Bản Chính thức (Stable)"
+
+msgid "Star Resonance"
+msgstr "Star Resonance (星痕共鸣)"
+
+msgid "Update success {from_version} -> {to_version}"
+msgstr "Cập nhật thành công {from_version} -> {to_version}"
+
+msgid "Wuthering Waves"
+msgstr "Wuthering Waves (鸣潮)"
+
+msgid "ok-py Automation Tool"
+msgstr "Công cụ Tự động ok-py"
+
+msgid "ok-script App Template"
+msgstr "Mẫu ứng dụng ok-script"
+
+msgid "All Levels"
+msgstr "Mọi cấp độ"
+
+msgid "Drag"
+msgstr "Kéo"
+
+msgid "Filter logs..."
+msgstr "Lọc nhật ký..."
+
+msgid "Pin"
+msgstr "Ghim lên trên"
+
+msgid "Unpin"
+msgstr "Bỏ ghim"
+
+msgid "Waiting for ok-script.log"
+msgstr "Đang chờ nhật ký ok-script.log"
+
+msgid "records"
+msgstr "dòng"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "FAQ"
+msgstr "Hướng dẫn sử dụng (FAQ)"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Share"
+msgstr "Chia sẻ liên kết tải"
+
+msgid "Share Link copied to clipboard"
+msgstr "Liên kết chia sẻ đã được sao chép vào clipboard"
+
+msgid "Sponsor"
+msgstr "Tài trợ & Ủng hộ"
+
+msgid "Are you sure you want to update to {version} {type}?"
+msgstr "Bạn có chắc chắn muốn cập nhật lên {version} {type} không?"
+
+msgid "Check for update error!"
+msgstr "Lỗi kiểm tra cập nhật!"
+
+msgid "Checking for updates"
+msgstr "Đang kiểm tra cập nhật..."
+
+msgid "Downloading {progress} {percent}%"
+msgstr "Đang tải xuống: {progress} {percent}%"
+
+msgid "Found new version!"
+msgstr "Đã tìm thấy phiên bản mới!"
+
+msgid "Release"
+msgstr "Bản chính thức"
+
+msgid "This is the newest version!"
+msgstr "Hiện tại đã là phiên bản mới nhất!"
+
+msgid "Update Now"
+msgstr "Cập nhật ngay"
+
+msgid "Update to {version} {type}"
+msgstr "Cập nhật lên {version} {type}"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Please input item"
+msgstr "Vui lòng nhập nội dung mục"
+
+msgid "Remove"
+msgstr "Xóa"
+
+msgid "Go to Config"
+msgstr "Đi đến Cài đặt"
+
+msgid "All Files (*)"
+msgstr "Tất cả tệp (*)"
+
+msgid "(0 = disabled)"
+msgstr "(0 = tắt)"
+
+msgid "24h"
+msgstr "24 Giờ"
+
+msgid "Are you sure you want to delete task"
+msgstr "Bạn có chắc chắn muốn xóa lịch nhiệm vụ này không"
+
+msgid "Auto exit after task done (-e)"
+msgstr "Tự động thoát sau khi hoàn thành (-e)"
+
+msgid "Create"
+msgstr "Tạo mới"
+
+msgid "Create Schedule Task"
+msgstr "Tạo lịch chạy nhiệm vụ"
+
+msgid "Current App"
+msgstr "Ứng dụng hiện tại"
+
+msgid "Custom Interval"
+msgstr "Khoảng thời gian tùy chỉnh"
+
+msgid "Days"
+msgstr "Ngày"
+
+msgid "Failed to create task"
+msgstr "Tạo nhiệm vụ thất bại"
+
+msgid "Failed to delete task"
+msgstr "Xóa nhiệm vụ thất bại"
+
+msgid "Failed to load tasks"
+msgstr "Không thể tải danh sách nhiệm vụ"
+
+msgid "Failed to modify task"
+msgstr "Chỉnh sửa nhiệm vụ thất bại"
+
+msgid "Failed to toggle task"
+msgstr "Bật/tắt nhiệm vụ thất bại"
+
+msgid "Hour"
+msgstr "Giờ"
+
+msgid "Hours"
+msgstr "Giờ"
+
+msgid "Minute"
+msgstr "Phút"
+
+msgid "Modify Schedule Task"
+msgstr "Chỉnh sửa lịch chạy nhiệm vụ"
+
+msgid "Next Run"
+msgstr "Lần chạy tiếp theo"
+
+msgid "No tasks available"
+msgstr "Không có nhiệm vụ nào"
+
+msgid "Refresh failed"
+msgstr "Làm mới thất bại"
+
+msgid "Select Task"
+msgstr "Chọn nhiệm vụ"
+
+msgid "Start Time"
+msgstr "Thời gian bắt đầu"
+
+msgid "Startup Options"
+msgstr "Tùy chọn khởi động"
+
+msgid "Task Index (-t)"
+msgstr "Chỉ số nhiệm vụ (-t)"
+
+msgid "Task Name"
+msgstr "Tên nhiệm vụ"
+
+msgid "Task Schedule"
+msgstr "Lập lịch nhiệm vụ"
+
+msgid "Task created successfully"
+msgstr "Tạo lịch nhiệm vụ thành công"
+
+msgid "Task deleted successfully"
+msgstr "Xóa lịch nhiệm vụ thành công"
+
+msgid "Task disabled"
+msgstr "Đã tắt lịch nhiệm vụ"
+
+msgid "Task enabled"
+msgstr "Đã bật lịch nhiệm vụ"
+
+msgid "Task modified successfully"
+msgstr "Chỉnh sửa lịch nhiệm vụ thành công"
+
+msgid "Tasks refreshed"
+msgstr "Đã làm mới danh sách lịch"
+
+msgid "Timeout"
+msgstr "Hết thời gian"
+
+msgid "Trigger Type"
+msgstr "Loại kích hoạt"
+
+msgid "hours (0 = unlimited)"
+msgstr "giờ (0 = không giới hạn)"
+
+msgid "Call"
+msgstr "Gọi"
+
+msgid "Capture Screenshot"
+msgstr "Chụp màn hình"
+
+msgid "Capture Success"
+msgstr "Chụp ảnh màn hình thành công"
+
+msgid "Capture returned None"
+msgstr "Chụp ảnh màn hình trả về rỗng"
+
+msgid "Convert i18n files"
+msgstr "Biên dịch tệp i18n"
+
+msgid "Debug Task Function"
+msgstr "Gọi hàm Task"
+
+msgid "Debug Tool"
+msgstr "Công cụ gỡ lỗi"
+
+msgid "Drop or Select Screenshot"
+msgstr "Kéo thả hoặc chọn ảnh chụp màn hình"
+
+msgid "Dump Threads(HotKey:Ctrl+Alt+D)"
+msgstr "Dump Threads (Phím tắt: Ctrl+Alt+D)"
+
+msgid "Generate i18n files"
+msgstr "Tạo tệp i18n"
+
+msgid "No Capture Available or Selected"
+msgstr "Không có phương thức chụp màn hình khả dụng hoặc chưa chọn"
+
+msgid "No OCR configured"
+msgstr "Chưa cấu hình OCR"
+
+msgid "No such attr: {func_name}"
+msgstr "Không có thuộc tính hoặc phương thức: {func_name}"
+
+msgid "OCR success: {result}"
+msgstr "Nhận diện OCR thành công: {result}"
+
+msgid "Select Screenshots"
+msgstr "Chọn ảnh chụp màn hình"
+
+msgid "Type a function or property"
+msgstr "Nhập tên phương thức hoặc thuộc tính"
+
+msgid "call success: {result}"
+msgstr "Gọi hàm thành công: {result}"
+
+msgid "{num} images selected"
+msgstr "Đã chọn {num} hình ảnh"
+
+msgid "Enter Python code here..."
+msgstr "Nhập mã Python tại đây..."
+
+msgid "Output will be shown here..."
+msgstr "Kết quả thực thi sẽ hiển thị ở đây..."
+
+msgid "Run Python Code"
+msgstr "Chạy mã Python"
+
+msgid "Choose Task:"
+msgstr "Chọn nhiệm vụ:"
+
+msgid "Class Name (English only)"
+msgstr "Tên lớp (Chỉ dùng tiếng Anh)"
+
+msgid "Control"
+msgstr "Điều khiển"
+
+msgid "Copy Task"
+msgstr "Sao chép nhiệm vụ"
+
+msgid "Create New Task"
+msgstr "Tạo nhiệm vụ mới"
+
+msgid "Description (Optional)"
+msgstr "Mô tả (Tùy chọn)"
+
+msgid "Display name for the script"
+msgstr "Tên hiển thị cho tập lệnh"
+
+msgid "English, numbers and valid filename chars only"
+msgstr "Chỉ dùng chữ cái tiếng Anh, chữ số và ký tự hợp lệ"
+
+msgid "Export"
+msgstr "Xuất"
+
+msgid "Export Script"
+msgstr "Xuất tập lệnh"
+
+msgid "File"
+msgstr "Tệp tin"
+
+msgid "File Name:"
+msgstr "Tên tệp:"
+
+msgid "Import Script"
+msgstr "Nhập tập lệnh"
+
+msgid "Key"
+msgstr "Bàn phím"
+
+msgid "Logging"
+msgstr "Ghi nhật ký"
+
+msgid "Loop infinitely"
+msgstr "Lặp vô hạn"
+
+msgid "Loop x times"
+msgstr "Lặp số lần quy định"
+
+msgid "Mouse"
+msgstr "Chuột"
+
+msgid "No loop"
+msgstr "Không lặp"
+
+msgid "OCR"
+msgstr "Nhận diện chữ (OCR)"
+
+msgid "Record"
+msgstr "Ghi hình"
+
+msgid "Run"
+msgstr "Chạy thử"
+
+msgid "Save Changes"
+msgstr "Lưu thay đổi"
+
+msgid "Script exported successfully to Downloads folder."
+msgstr "Đã xuất tập lệnh vào thư mục Downloads."
+
+msgid "Search templates..."
+msgstr "Tìm kiếm mẫu..."
+
+msgid "Task Name is required."
+msgstr "Cần nhập tên nhiệm vụ."
+
+msgid "Task copied successfully."
+msgstr "Đã sao chép nhiệm vụ thành công."
+
+msgid "Task created successfully."
+msgstr "Đã tạo nhiệm vụ thành công."
+
+msgid "Task deleted successfully."
+msgstr "Đã xóa nhiệm vụ thành công."
+
+msgid "Template Matching"
+msgstr "Khớp mẫu hình ảnh"
+
+msgid "Window"
+msgstr "Cửa sổ"
+
+msgid "Generate label enum file"
+msgstr "Tạo tệp Enum nhãn"
+
+msgid "Markup"
+msgstr "Gán nhãn"
+
+msgid "No templates yet"
+msgstr "Chưa có mẫu hình ảnh nào"
+
+msgid "Save To"
+msgstr "Lưu vào"
+
+msgid "Screenshot"
+msgstr "Chụp màn hình"
+
+msgid "Search by name or category..."
+msgstr "Tìm theo tên hoặc danh mục..."
+
+msgid "Take Screenshot"
+msgstr "Chụp ảnh màn hình mới"
+
+msgid "Another instance is already running"
+msgstr ""
+"Một phiên bản khác của công cụ đang chạy, vui lòng tắt phiên bản đó trước."
+
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Auto Resize Game Window"
+msgstr "Tự động điều chỉnh độ phân giải cửa sổ game"
+
+msgid "Auto Start Game"
+msgstr "Tự động khởi động Game"
+
+msgid "Auto Start Game When App Starts"
+msgstr "Tự động bật game khi khởi động công cụ"
+
+msgid "Auto exit because game exited"
+msgstr "Tự động đóng do game đã thoát"
+
+msgid "Basic Options"
+msgstr "Cài đặt cơ bản"
+
+msgid "Blur"
+msgstr "Làm mờ (Blur)"
+
+msgid "Blur Algorithm"
+msgstr "Thuật toán che phủ"
+
+msgid "Blur Game UID etc to enhance OLED life"
+msgstr "Làm mờ UID game và vùng cố định để bảo vệ màn hình OLED và bảo mật"
+
+msgid "Capture Frame Rate"
+msgstr "Tốc độ chụp màn hình (FPS)"
+
+msgid "Capture Latency"
+msgstr "Độ trễ chụp màn hình"
+
+msgid "China"
+msgstr "Nội địa (Trung Quốc)"
+
+msgid "Configure notification providers"
+msgstr "Cấu hình các dịch vụ gửi thông báo"
+
+msgid "Discord Notification"
+msgstr "Thông báo Discord"
+
+msgid "Discord Webhook"
+msgstr "Discord Webhook URL"
+
+msgid "Discord channel webhook URL"
+msgstr "Địa chỉ Webhook kênh Discord"
+
+msgid "Enable Blur"
+msgstr "Bật làm mờ che thông tin"
+
+msgid "Exit After Task"
+msgstr "Thoát sau khi xong việc"
+
+msgid "Exit App when Game Exits"
+msgstr "Thoát ứng dụng khi game thoát"
+
+msgid "Exit because game exited"
+msgstr "Ứng dụng tự động thoát do game đã đóng!"
+
+msgid "Exit the Game and the App after Successfully Executing the Task"
+msgstr "Thoát cả Game và Ứng dụng sau khi thực hiện xong nhiệm vụ"
+
+msgid "Exit_After_Execution"
+msgstr "Thoát sau khi chạy xong"
+
+msgid "Frame Count"
+msgstr "Tổng số khung hình"
+
+msgid "Game Resolution"
+msgstr "Độ phân giải cửa sổ"
+
+msgid "Game Sound"
+msgstr "Âm thanh game"
+
+msgid "Global"
+msgstr "Quốc tế (Global)"
+
+msgid ""
+"Increase Delay between Trigger Tasks to Reduce CPU/GPU Usage(Milliseconds)"
+msgstr ""
+"Tăng độ trễ giữa các nhiệm vụ tự động để giảm tiêu thụ CPU/GPU (mili-giây)"
+
+msgid "Inpaint"
+msgstr "Lấp đầy nội dung (Inpaint)"
+
+msgid "Install dir {path} must be an English path, move to another path."
+msgstr ""
+"Thư mục cài đặt \"{path}\" chứa ký tự có dấu hoặc khoảng trắng đặc biệt. Vui"
+" lòng di chuyển thư mục sang đường dẫn chỉ chứa chữ tiếng Anh không dấu (ví "
+"dụ: D:\\ok-kes) để tránh lỗi thư viện OCR."
+
+msgid "Launch with DX11"
+msgstr "Khởi chạy với DirectX 11"
+
+msgid "Memory"
+msgstr "Bộ nhớ (RAM)"
+
+msgid "Method used to obscure configured areas"
+msgstr "Phương pháp được sử dụng để che các khu vực đã cấu hình"
+
+msgid "Minimize Window to System Tray when Closing"
+msgstr "Thu nhỏ xuống khay hệ thống khi bấm nút đóng"
+
+msgid "Mute Game while in Background"
+msgstr "Tắt tiếng game khi ở chế độ nền"
+
+msgid "New Version {} Available"
+msgstr "Có phiên bản mới {} có thể cập nhật!"
+
+msgid "Notification"
+msgstr "Thông báo"
+
+msgid "OCR Latency"
+msgstr "Độ trễ nhận diện OCR"
+
+msgid "Paused because game exited"
+msgstr "Đã tạm dừng: Game đã bị đóng!"
+
+msgid "Paused because game window is minimized or out of screen!"
+msgstr "Đã tạm dừng: Cửa sổ game đang bị thu nhỏ hoặc nằm ngoài màn hình!"
+
+msgid "Performance Test"
+msgstr "Kiểm tra hiệu năng"
+
+msgid "Process Frame Rate"
+msgstr "Tốc độ xử lý (FPS)"
+
+msgid "Send notifications to a Discord webhook"
+msgstr "Gửi thông báo tới Discord Webhook"
+
+msgid "Show notifications using the Windows system tray"
+msgstr "Hiển thị thông báo qua khay hệ thống Windows"
+
+msgid "Successfully Executed Task, Exiting Game and App!"
+msgstr "Đã thực hiện xong nhiệm vụ, đang thoát Game và Ứng dụng!"
+
+msgid "Switch between different Windows capture methods"
+msgstr "Chuyển đổi giữa các phương thức chụp màn hình Windows khác nhau"
+
+msgid "System Notification"
+msgstr "Thông báo hệ thống"
+
+msgid "Telegram Bot Token"
+msgstr "Telegram Bot Token"
+
+msgid "Telegram Chat ID"
+msgstr "Telegram Chat ID"
+
+msgid "Telegram Notification"
+msgstr "Thông báo Telegram"
+
+msgid "Texts"
+msgstr "Kết quả nhận diện văn bản (OCR)"
+
+msgid "Trigger Interval"
+msgstr "Khoảng thời gian kích hoạt"
+
+msgid "Use DirectML"
+msgstr "Sử dụng DirectML"
+
+msgid "Use GPU to Improve Performance"
+msgstr "Nếu bạn có card đồ họa VRAM lớn, chọn 'Bật' để tăng tốc hiệu năng"
+
+msgid "Window Config"
+msgstr "Cài đặt Cửa sổ"
+
+msgid "Windows Capture"
+msgstr "Phương thức chụp màn hình Windows"
+
+msgid "ONNX Runtime"
+msgstr "ONNX Runtime (Khuyên dùng)"
+
+msgid "OpenVINO"
+msgstr "OpenVINO (Intel)"
+
+msgid "QQ Group"
+msgstr "Nhóm QQ"
+
+msgid "QQ Channel"
+msgstr "Kênh QQ"
+
+msgid ""
+"Image resource load failed, please try install again.(Don't install in "
+"OneDrive or directory containing Chinese or space)"
+msgstr ""
+"Tải tài nguyên hình ảnh thất bại, vui lòng cài đặt lại. (Không cài đặt trong"
+" thư mục OneDrive hoặc đường dẫn chứa tiếng Việt có dấu, chữ Trung Quốc hay "
+"khoảng trắng)"
+
+msgid "Path is relative to the workspace root."
+msgstr "Đường dẫn tương đối so với thư mục gốc của không gian làm việc."
+
+msgid "Are you sure you want to delete "
+msgstr "Bạn có chắc chắn muốn xóa "
+
+msgid "Box"
+msgstr "Khung nhận diện"
+
+msgid "ADB"
+msgstr "Giả lập / ADB"
+
+msgid "DebugTab"
+msgstr "Gỡ lỗi"
+
+msgid "Can"
+msgstr "Có thể"
+
+msgid "Already exists in '{}'"
+msgstr "Đã tồn tại trong '{}'"
+
+msgid "Are you sure you want to delete '{}'?"
+msgstr "Bạn có chắc chắn muốn xóa '{}' không?"
+
+msgid "Flow Layout"
+msgstr "Bố cục dạng dòng"
+
+msgid "Recording will start when window '{hwnd_name}' becomes active."
+msgstr "Quá trình ghi sẽ bắt đầu khi cửa sổ '{hwnd_name}' hoạt động."
+
+msgid "New Task"
+msgstr "Tạo nhiệm vụ mới"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Required"
+msgstr "Bắt buộc"
+
+msgid "Recording"
+msgstr "Đang ghi hình"
+
+msgid "Stop Recording"
+msgstr "Dừng ghi hình"
+
+msgid "click"
+msgstr "Nhấp chuột (click)"
+
+msgid "middle_click"
+msgstr "Nhấp chuột giữa (middle_click)"
+
+msgid "right_click"
+msgstr "Nhấp chuột phải (right_click)"
+
+msgid "mouse_down"
+msgstr "Nhấn giữ chuột (mouse_down)"
+
+msgid "mouse_up"
+msgstr "Thả chuột (mouse_up)"
+
+msgid "swipe_relative"
+msgstr "Vuốt tỉ lệ (swipe_relative)"
+
+msgid "scroll_relative"
+msgstr "Cuộn chuột tỉ lệ (scroll_relative)"
+
+msgid "scroll"
+msgstr "Cuộn chuột (scroll)"
+
+msgid "swipe"
+msgstr "Vuốt (swipe)"
+
+msgid "click_box_if_name_match"
+msgstr "Nhấp ô theo tên (click_box_if_name_match)"
+
+msgid "click_relative"
+msgstr "Nhấp tỉ lệ (click_relative)"
+
+msgid "middle_click_relative"
+msgstr "Nhấp giữa tỉ lệ (middle_click_relative)"
+
+msgid "move_relative"
+msgstr "Di chuyển chuột tỉ lệ (move_relative)"
+
+msgid "move"
+msgstr "Di chuyển chuột (move)"
+
+msgid "click_box"
+msgstr "Nhấp vào ô (click_box)"
+
+msgid "wait_click_box"
+msgstr "Đợi & nhấp ô (wait_click_box)"
+
+msgid "wait_click_feature"
+msgstr "Đợi & nhấp hình ảnh (wait_click_feature)"
+
+msgid "wait_click_ocr"
+msgstr "Đợi & nhấp chữ OCR (wait_click_ocr)"
+
+msgid "back"
+msgstr "Quay lại (back)"
+
+msgid "input_text"
+msgstr "Nhập văn bản (input_text)"
+
+msgid "send_key"
+msgstr "Gửi phím (send_key)"
+
+msgid "send_key_down"
+msgstr "Nhấn giữ phím (send_key_down)"
+
+msgid "send_key_up"
+msgstr "Thả phím (send_key_up)"
+
+msgid "sleep"
+msgstr "Chờ giây (sleep)"
+
+msgid "wait_until"
+msgstr "Chờ đến khi (wait_until)"
+
+msgid "next_frame"
+msgstr "Khung hình kế (next_frame)"
+
+msgid "sleep_check"
+msgstr "Kiểm tra & Chờ (sleep_check)"
+
+msgid "enable"
+msgstr "Bật nhiệm vụ (enable)"
+
+msgid "pause"
+msgstr "Tạm dừng (pause)"
+
+msgid "unpause"
+msgstr "Tiếp tục (unpause)"
+
+msgid "disable"
+msgstr "Tắt nhiệm vụ (disable)"
+
+msgid "ocr"
+msgstr "Nhận diện OCR (ocr)"
+
+msgid "add_text_fix"
+msgstr "Sửa lỗi chữ OCR (add_text_fix)"
+
+msgid "wait_ocr"
+msgstr "Đợi chữ OCR (wait_ocr)"
+
+msgid "find_feature"
+msgstr "Tìm hình ảnh mẫu (find_feature)"
+
+msgid "get_feature_by_name"
+msgstr "Lấy mẫu theo tên (get_feature_by_name)"
+
+msgid "find_feature_and_set"
+msgstr "Tìm & gán mẫu (find_feature_and_set)"
+
+msgid "wait_feature"
+msgstr "Đợi hình ảnh mẫu (wait_feature)"
+
+msgid "find_one"
+msgstr "Tìm 1 mẫu ảnh (find_one)"
+
+msgid "feature_exists"
+msgstr "Kiểm tra ảnh tồn tại (feature_exists)"
+
+msgid "find_best_match_in_box"
+msgstr "Tìm mẫu khớp nhất (find_best_match_in_box)"
+
+msgid "find_first_match_in_box"
+msgstr "Tìm mẫu đầu tiên (find_first_match_in_box)"
+
+msgid "find_boxes"
+msgstr "Tìm các vùng khớp (find_boxes)"
+
+msgid "box_in_horizontal_center"
+msgstr "Căn giữa ngang (box_in_horizontal_center)"
+
+msgid "box_of_screen"
+msgstr "Vùng màn hình (box_of_screen)"
+
+msgid "box_of_screen_scaled"
+msgstr "Vùng màn hình tỉ lệ (box_of_screen_scaled)"
+
+msgid "height_of_screen"
+msgstr "Chiều cao màn hình (height_of_screen)"
+
+msgid "width_of_screen"
+msgstr "Chiều rộng màn hình (width_of_screen)"
+
+msgid "draw_boxes"
+msgstr "Vẽ khung nhận diện (draw_boxes)"
+
+msgid "clear_box"
+msgstr "Xóa khung vẽ (clear_box)"
+
+msgid "ensure_in_front"
+msgstr "Đưa lên trên cùng (ensure_in_front)"
+
+msgid "is_adb"
+msgstr "Kiểm tra ADB (is_adb)"
+
+msgid "adb_ui_dump"
+msgstr "Trích xuất UI ADB (adb_ui_dump)"
+
+msgid "adb_shell"
+msgstr "Lệnh shell ADB (adb_shell)"
+
+msgid "screenshot"
+msgstr "Chụp ảnh màn hình (screenshot)"
+
+msgid "log_info"
+msgstr "Ghi nhật ký Info (log_info)"
+
+msgid "log_debug"
+msgstr "Ghi nhật ký Debug (log_debug)"
+
+msgid "log_warning"
+msgstr "Ghi cảnh báo (log_warning)"
+
+msgid "log_error"
+msgstr "Ghi lỗi (log_error)"
+
+msgid "info_clear"
+msgstr "Xóa dữ liệu (info_clear)"
+
+msgid "info_incr"
+msgstr "Tăng chỉ số (info_incr)"
+
+msgid "info_add_to_list"
+msgstr "Thêm vào danh sách (info_add_to_list)"
+
+msgid "info_set"
+msgstr "Đặt giá trị (info_set)"
+
+msgid "info_get"
+msgstr "Lấy giá trị (info_get)"
+
+msgid "info_add"
+msgstr "Cộng giá trị (info_add)"
+
+msgid "get_task_by_class"
+msgstr "Lấy task theo lớp (get_task_by_class)"
+
+msgid "get_overlay_view"
+msgstr "Lấy lớp phủ (get_overlay_view)"
+
+msgid "clipboard"
+msgstr "Bộ nhớ tạm (clipboard)"
+
+msgid "is_browser"
+msgstr "Kiểm tra trình duyệt (is_browser)"
+
+msgid "out_of_ratio"
+msgstr "Kiểm tra lệch tỉ lệ (out_of_ratio)"
+
+msgid "calculate_color_percentage"
+msgstr "Tính phần trăm màu (calculate_color_percentage)"
+
+msgid "create_shortcut"
+msgstr "Tạo phím tắt (create_shortcut)"
+
+msgid "tr"
+msgstr "Dịch ngôn ngữ (tr)"
+
+msgid "get_status"
+msgstr "Lấy trạng thái (get_status)"
+
+msgid "ensure_capture"
+msgstr "Đảm bảo chụp màn hình (ensure_capture)"
+
+msgid "update_capture"
+msgstr "Cập nhật khung hình (update_capture)"
+
+msgid "go_to_tab"
+msgstr "Chuyển tab (go_to_tab)"
+
+msgid "notification"
+msgstr "Gửi thông báo (notification)"
+
+msgid "trigger"
+msgstr "Kích hoạt (trigger)"

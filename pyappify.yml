@@ -1,0 +1,13 @@
+name: "ok-kes"
+uac: true
+profiles:
+  - name: "China"
+    # 需要「安装后自动更新」时，把下面这行改成你自己的公开仓库地址（必须带 v* 版本 tag）。
+    # 留空则构建时用 use_git_url: false 打包本地文件，产物无法自动更新，但安装包完全可用。
+    # git_url: "https://github.com/<你的用户名>/<你的仓库>.git"
+    admin: true
+    main_script: "main.py"
+    requires_python: "3.12"
+    requirements: "requirements.txt"
+    use_pythonw: true
+    show_add_defender: true
