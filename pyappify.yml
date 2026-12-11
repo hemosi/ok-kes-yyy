@@ -2,7 +2,8 @@ name: "ok-kes"
 uac: true
 profiles:
   - name: "China"
-    git_url: "https://cnb.cool/baoxin1100/ok-kes.git"
+    # 原 git_url 指向已删除的 cnb.cool/baoxin1100/ok-kes，构建时会拉取失败。
+    # 构建时用 use_git_url: false 打包本地文件，产物无法自动更新，但安装包完全可用。
     admin: true
     main_script: "main.py"
     requires_python: "3.12"
@@ -10,8 +11,3 @@ profiles:
     use_pythonw: true
     show_add_defender: true
     # PYTHONPATH: "your/default/path" # Optional, will be "" if missing
-
-  # - name: "Global"
-  #   git_url: "https://github.com/ok-oldking/ok-py-update.git"
-  #   main_script: "main.py"
-  #   requirements: "requirements.txt"

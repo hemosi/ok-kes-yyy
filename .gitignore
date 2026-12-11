@@ -2,7 +2,7 @@ my_key.txt
 ok_templates/
 updates/
 working/
-update/
+/update/
 tesseract
 models
 fonts
@@ -38,7 +38,7 @@ site/
 build/
 *.spec
 .Python
-test/
+/test/
 logs/
 develop-eggs/
 downloads/
